@@ -198,6 +198,13 @@ alias tms='tmux switch-client -t'
 alias tmkillall='tmux kill-server'
 
 #------------------------------------------------------------------------------
+# REX ALIASES
+#------------------------------------------------------------------------------
+
+# Execute commands for the Debian Homelab server
+alias rxhl='rex -S homelab'
+
+#------------------------------------------------------------------------------
 # DOCKER
 #------------------------------------------------------------------------------
 alias dps='sudo docker ps'            # List all containers (running)
