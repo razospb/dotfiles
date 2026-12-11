@@ -80,6 +80,14 @@ return {
           end,
           desc = "Close buffer from tabline",
         },
+        ["<Leader>z"] = { desc = "󰐱 Customs" },
+        ["<Leader>zc"] = {
+          function()
+            local ns = vim.api.nvim_create_namespace "nvim.multicursor"
+            vim.api.nvim_buf_clear_namespace(0, ns, 0, -1)
+          end,
+          desc = "Clear multicursors",
+        },
 
         -- tables with just a `desc` key will be registered with which-key if it's installed
         -- this is useful for naming menus
@@ -89,8 +97,8 @@ return {
         -- ["<C-S>"] = false,
       },
       v = {
-        ["<Leader>m"] = { desc = "Discard" },
-        ["<Leader>md"] = { '"_d', desc = "Black-hole delete" },
+        ["<Leader>z"] = { desc = "󰐱 Customs" },
+        ["<Leader>zd"] = { '"_d', desc = "Black-hole delete" },
         -- More sane indentation mappigs
         ["<"] = { "<gv", desc = "Unindent and keep selection" },
         [">"] = { ">gv", desc = "Indent and keep selection" },
