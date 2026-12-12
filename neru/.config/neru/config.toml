@@ -190,11 +190,11 @@ generic_clickable_min_confidence = 0.5 # Minimum confidence for generic clickabl
 [grid]
 enabled = true
 
-characters = "asdfghjkl" # Primary grid labels
+characters = "arstgmneio" # Primary grid labels
 # characters = "asdfghjkl" # Primary grid labels
 # row_labels = "asdfghjkl"
 # col_labels = "asdfghjkl"
-sublayer_keys = "asdfghjkl"
+sublayer_keys = "arstgmneio"
 max_label_length = 3
 
 live_match_update = true # Highlight cells as you type
@@ -206,7 +206,7 @@ enable_gc = false        # Periodic memory cleanup (adds CPU overhead)
 "Escape" = "idle"
 "`" = "toggle-cursor-follow-selection"
 "Backspace" = "action reset"
-"M" = "action move_mouse"
+"H" = "action move_mouse"
 
 # Shared Hotkeys
 "Enter" = "action backspace"
@@ -239,7 +239,7 @@ background_color = "#33000000"
 enabled = true
 grid_cols = 3       # Number of columns (>= 1)
 grid_rows = 3       # Number of rows (>= 1)
-keys = "uiojklm,."  # Cell selection keys (must be grid_cols * grid_rows chars)
+keys = "luyneih,."  # Cell selection keys (must be grid_cols * grid_rows chars)
 min_size_width = 1  # Stop subdividing below this width (px)
 min_size_height = 1 # Stop subdividing below this height (px)
 max_depth = 10      # Maximum recursion levels (1–20)
