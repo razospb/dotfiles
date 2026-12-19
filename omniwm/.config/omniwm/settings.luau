@@ -79,6 +79,18 @@ local settings: OmniWMSettings = {
             minHeight = 320,
             minWidth = 660,
         },
+        {
+            bundleId = "com.apple.finder",
+            id = "0ED47879-0751-4006-90A2-CEB416910417",
+            layout = "float",
+            scratchpad = 1,
+        },
+        {
+            bundleId = "com.apple.Notes",
+            id = "F6DF3385-B74B-45D8-9E97-0FB97C13CB52",
+            layout = "float",
+            scratchpad = 1,
+        },
     },
     appTheming = {
         custom = {},
@@ -94,24 +106,29 @@ local settings: OmniWMSettings = {
         terminalColors = "palette",
     },
     appearance = {
-        tabRailAppIcons = false,
-        tabRailMode = "reserved",
+        tabRailAppIcons = true,
+        tabRailMode = "overlay",
     },
     borders = {
         aboveWindows = false,
         color = {
             alpha = 1,
-            blue = 0.979300037944676,
+            blue = 1,
             green = 1,
-            red = 0.08458520228437894,
+            red = 1,
         },
         enabled = true,
         inactiveWindowDimming = {
             direction = "dark",
             enabled = false,
-            strength = 0.05,
+            strength = 0.15,
         },
         width = 5,
+        glow = {
+            enabled = false,
+            opacity = 0.5,
+            radius = 5,
+        },
     },
     clipboard = {
         historyEnabled = false,
@@ -161,10 +178,10 @@ local settings: OmniWMSettings = {
             right = 0,
             top = 0,
         },
-        size = 16,
+        size = 10,
     },
     general = {
-        animationSpeed = 1,
+        animationSpeed = 1.5,
         animationsEnabled = true,
         defaultLayoutType = "niri",
         focusBorderFadeIn = false,
@@ -216,82 +233,102 @@ local settings: OmniWMSettings = {
         {
             binding = "Unassigned",
             id = "toggleScratchpad.1",
+            modeKey = "1",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.1",
+            modeKey = "Shift+1",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.2",
+            modeKey = "2",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.2",
+            modeKey = "Shift+2",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.3",
+            modeKey = "3",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.3",
+            modeKey = "Shift+3",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.4",
+            modeKey = "4",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.4",
+            modeKey = "Shift+4",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.5",
+            modeKey = "5",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.5",
+            modeKey = "Shift+5",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.6",
+            modeKey = "6",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.6",
+            modeKey = "Shift+6",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.7",
+            modeKey = "7",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.7",
+            modeKey = "Shift+7",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.8",
+            modeKey = "8",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.8",
+            modeKey = "Shift+8",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.9",
+            modeKey = "9",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.9",
+            modeKey = "Shift+9",
         },
         {
             binding = "Unassigned",
             id = "toggleScratchpad.10",
+            modeKey = "0",
         },
         {
             binding = "Unassigned",
             id = "assignFocusedWindowToScratchpad.10",
+            modeKey = "Shift+0",
         },
         {
             binding = "Option+1",
@@ -450,19 +487,19 @@ local settings: OmniWMSettings = {
             id = "switchWorkspace.previous",
         },
         {
-            binding = "Option+Left Arrow",
+            binding = "Option+M",
             id = "focus.left",
         },
         {
-            binding = "Option+Down Arrow",
+            binding = "Option+N",
             id = "focus.down",
         },
         {
-            binding = "Option+Up Arrow",
+            binding = "Option+E",
             id = "focus.up",
         },
         {
-            binding = "Option+Right Arrow",
+            binding = "Option+I",
             id = "focus.right",
         },
         {
@@ -518,11 +555,11 @@ local settings: OmniWMSettings = {
             id = "centerVisibleColumns",
         },
         {
-            binding = "Control+Option+Shift+Up Arrow",
+            binding = "Control+Option+Shift+E",
             id = "moveWindowToWorkspaceUp",
         },
         {
-            binding = "Control+Option+Shift+Down Arrow",
+            binding = "Control+Option+Shift+N",
             id = "moveWindowToWorkspaceDown",
         },
         {
@@ -570,19 +607,19 @@ local settings: OmniWMSettings = {
             id = "moveColumnToWorkspace.8",
         },
         {
-            binding = "Option+Shift+Left Arrow",
+            binding = "Option+Shift+M",
             id = "move.left",
         },
         {
-            binding = "Option+Shift+Down Arrow",
+            binding = "Option+Shift+N",
             id = "move.down",
         },
         {
-            binding = "Option+Shift+Up Arrow",
+            binding = "Option+Shift+E",
             id = "move.up",
         },
         {
-            binding = "Option+Shift+Right Arrow",
+            binding = "Option+Shift+I",
             id = "move.right",
         },
         {
@@ -662,11 +699,11 @@ local settings: OmniWMSettings = {
             id = "toggleNativeFullscreen",
         },
         {
-            binding = "Control+Option+Shift+Left Arrow",
+            binding = "Control+Option+Shift+M",
             id = "moveColumn.left",
         },
         {
-            binding = "Control+Option+Shift+Right Arrow",
+            binding = "Control+Option+Shift+I",
             id = "moveColumn.right",
         },
         {
@@ -990,11 +1027,11 @@ local settings: OmniWMSettings = {
             id = "mediaPrevious",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Shift+Grave",
             id = "toggleShortcutPause",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+Space",
             id = "beginPrefix",
         },
         {
@@ -1146,11 +1183,12 @@ local settings: OmniWMSettings = {
             id = "openCommandPalette.files",
         },
         {
-            binding = "Option+Shift+R",
+            binding = "Unassigned",
             id = "raiseAllFloatingWindows",
+            modeKey = "Shift+F",
         },
         {
-            binding = "Unassigned",
+            binding = "Option+F",
             id = "toggleFloatingFocus",
         },
         {
@@ -1160,6 +1198,7 @@ local settings: OmniWMSettings = {
         {
             binding = "Unassigned",
             id = "toggleFocusedWindowFloating",
+            modeKey = "F",
         },
         {
             binding = "Unassigned",
@@ -1172,6 +1211,7 @@ local settings: OmniWMSettings = {
         {
             binding = "Unassigned",
             id = "openSettings",
+            modeKey = "Comma",
         },
         {
             binding = "Unassigned",
@@ -1188,10 +1228,12 @@ local settings: OmniWMSettings = {
         {
             binding = "Unassigned",
             id = "toggleInactiveDimming",
+            modeKey = "D",
         },
         {
             binding = "Unassigned",
             id = "toggleWorkspaceBarVisibility",
+            modeKey = "B",
         },
         {
             binding = "Unassigned",
@@ -1249,14 +1291,14 @@ local settings: OmniWMSettings = {
         },
         defaultContainerPrimarySpan = 0.5,
         edgeGaps = true,
-        edgePeekPercent = 0,
+        edgePeekPercent = 1.5,
         fitToVisibleContainerCount = false,
         infiniteLoop = false,
         keepExistingWindowWidth = false,
         keepSizeOnUnstack = false,
         keepSizesOnDisplayMove = false,
         keepSizesOnSettingsChange = false,
-        keepStripEndsOnScreen = false,
+        keepStripEndsOnScreen = true,
         moveWindowStacksIntoColumn = true,
         overscrollVisibleStripPercent = 5,
         resizeStepPercent = 5,
@@ -1329,11 +1371,11 @@ local settings: OmniWMSettings = {
     },
     statusBar = {
         enabled = true,
-        showAppNames = false,
+        showAppNames = true,
         showIcon = true,
         showLayout = false,
-        showWorkspaceName = false,
-        useWorkspaceId = false,
+        showWorkspaceName = true,
+        useWorkspaceId = true,
     },
     statusMenu = {
         hiddenControls = {},
@@ -1428,7 +1470,6 @@ local settings: OmniWMSettings = {
             name = "5",
         },
         {
-            displayName = "❤️",
             id = "5953F2BF-A378-4266-91B2-287174C4FA4D",
             layoutType = "niri",
             monitorAssignment = {
@@ -1437,7 +1478,6 @@ local settings: OmniWMSettings = {
             name = "6",
         },
         {
-            displayName = "🚀",
             id = "A7D5E104-6985-4516-8ED5-07F144F2A33D",
             layoutType = "niri",
             monitorAssignment = {
