@@ -208,6 +208,7 @@ alias rxhl='rex -S homelab'
 # DOCKER
 #------------------------------------------------------------------------------
 alias dps='sudo docker ps'            # List all containers (running)
+alias dpst='sudo docker ps --format "table {{.Names}}\t{{.State}}\t{{.Status}}\t{{.Ports}}" | (sed -u 1q; sort)'
 alias dpsa='sudo docker ps -a'        # LIst all containers (running and stopped)
 alias dpss='sudo docker ps -a --format "table {{.Names}}\t{{.State}}\t{{.Status}}\t{{.Ports}}" | (sed -u 1q; sort)'
 alias ddf='sudo docker system df'     # Show Docker disk usage for containers, images, and volumes
